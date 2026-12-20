@@ -11,15 +11,15 @@ app_license = "mit"
 # required_apps = []
 
 # Each item in the list will be shown as an app in the apps page
-# add_to_apps_screen = [
-# 	{
-# 		"name": "offsite_backups",
-# 		"logo": "/assets/offsite_backups/logo.png",
-# 		"title": "Offsite Backups",
-# 		"route": "/offsite_backups",
-# 		"has_permission": "offsite_backups.api.permission.has_app_permission"
-# 	}
-# ]
+add_to_apps_screen = [
+	{
+		"name": "offsite_backups",
+		"logo": "/assets/offsite_backups/logo.svg",
+		"title": "Offsite Backups",
+		"route": "/desk/offsite-backups",
+		"has_permission": "offsite_backups.permissions.has_app_permission",
+	}
+]
 
 # Includes in <head>
 # ------------------
